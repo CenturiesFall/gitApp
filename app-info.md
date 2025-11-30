@@ -9,3 +9,5 @@
 **Wersja:** 1.0
 
 **Komponenty:** Footer, Header
+
+**Linia Testowa:** test
