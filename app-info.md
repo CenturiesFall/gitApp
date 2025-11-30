@@ -2,7 +2,7 @@
 
 **Nazwa projektu:** gitApp
 
-**Technologia:** RN
+**Technologia:** RN - ReactNative
 
 **Numer indeksu:** 2222
 
