@@ -5,3 +5,7 @@
 **Technologia:** RN
 
 **Numer indeksu:** 2222
+
+**Wersja:** 1.0
+
+**Komponenty:** Footer, Header
